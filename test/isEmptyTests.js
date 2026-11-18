@@ -1,7 +1,7 @@
 import { expect } from 'chai'
 import isEmpty from '../src/isEmpty.js'
 
-describe('isEmpty', () => {
+describe('isEmptyTests', () => {
     describe('with valid inputs', () => {
         it('should return true for an empty array', () => {
             expect(isEmpty([])).to.be.true
