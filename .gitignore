@@ -153,3 +153,6 @@ vite.config.ts.timestamp-*
 
 # Mochawesome
 mochawesome-report
+
+# MacOS specific environment
+.DS_Store
