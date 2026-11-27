@@ -79,6 +79,24 @@ describe('toNumberTests', () => {
             expect(toNumber(objWithStringValueOf)).to.equal(3.2)
         })
 
+        it('should return 0 when object valueOf returns numeric zero', () => {
+            // Arrange
+            const objWithZeroValueOf = { valueOf: () => 0 }
+            const objWithNegZeroValueOf = { valueOf: () => -0 }
+
+            // Act & Assert
+            expect(toNumber(objWithZeroValueOf)).to.equal(0)
+            expect(Object.is(toNumber(objWithNegZeroValueOf), -0)).to.be.true
+        })
+
+        it('should handle objects where valueOf is not a function', () => {
+            // Arrange
+            const objWithNonFunctionValueOf = { valueOf: 42 }
+
+            // Act & Assert
+            expect(toNumber(objWithNonFunctionValueOf)).to.be.NaN
+        })
+
         it('should convert single-element numeric arrays arrays', () => {
             expect(toNumber([3.2])).to.equal(3.2)
         })
