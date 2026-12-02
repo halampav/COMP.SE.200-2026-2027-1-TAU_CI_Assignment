@@ -1,8 +1,7 @@
 ---
 name: Bug report
 about: Report a defect found during testing
-title: "[BUG] "
-labels: BUG
+type: Bug
 ---
 
 **Title:** (short summary)
