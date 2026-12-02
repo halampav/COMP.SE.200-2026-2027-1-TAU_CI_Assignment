@@ -4,9 +4,7 @@ about: Report a defect found during testing
 type: Bug
 ---
 
-**Title:** (short summary)
-
-**Component:** (source file)
+**Component:** ``
 
 **Description:**
 (what is wrong)
