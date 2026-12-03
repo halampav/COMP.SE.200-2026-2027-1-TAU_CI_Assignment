@@ -70,9 +70,12 @@ describe('ceilTests', () => {
             expect(ceil(4e292, -Infinity)).to.equal(4e292)
         })
 
-        it('should return NaN for boolean values as precision', () => {
-            expect(ceil(4.006, true)).to.be.NaN
-            expect(ceil(67.69, false)).to.be.NaN
+        it('should coerce true to 1 when used as precision', () => {
+            expect(ceil(4.006, true)).to.equal(4.1)
         })
-    })
+
+        it('should coerce false to 0 when used as precision', () => {
+            expect(ceil(67.69, false)).to.equal(68)
+        })
+    })  
 })

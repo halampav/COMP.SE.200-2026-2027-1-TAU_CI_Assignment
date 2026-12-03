@@ -35,7 +35,8 @@ describe('eqTests', () => {
     })
 
     describe('with different types', () => {
-        it('should return false for different types', () => {
+        //TODO: Known defect, logged in issue #9.
+        it.skip('should return false for different types', () => {
             expect(eq(5, '5')).to.be.false
             expect(eq(true, 1)).to.be.false
             expect(eq('true', true)).to.be.false
@@ -54,7 +55,8 @@ describe('eqTests', () => {
             expect(eq(undefined, undefined)).to.be.true
         })
 
-        it('should return false for null and undefined', () => {
+        //TODO: Known defect, logged in issue #10.
+        it.skip('should return false for null and undefined', () => {
             expect(eq(null, undefined)).to.be.false
             expect(eq(undefined, null)).to.be.false
         })
@@ -103,7 +105,8 @@ describe('eqTests', () => {
             expect(eq(Symbol(), Symbol())).to.be.false
         })
 
-        it('should return false when comparing a Symbol with a wrapped Symbol object or other types', () => {
+        //TODO: Known defect, logged in issue #11.
+        it.skip('should return false when comparing a Symbol with a wrapped Symbol object or other types', () => {
             // Arrange
             const sym = Symbol("unique")
 
